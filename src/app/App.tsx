@@ -1,8 +1,8 @@
 import { useEffect, useState, type ChangeEvent } from "react";
 import "./App.css";
-import { AppLayout } from "./components/AppLayout";
-import { CounterSettings } from "./components/CounterSettings";
-import { CounterPanel } from "./components/CounterPanel";
+import { AppLayout } from "../components/AppLayout";
+import { CounterSettings } from "../components/CounterSettings";
+import { CounterPanel } from "../components/CounterPanel";
 
 const localStorageStartKey = "minValue";
 const localStorageMaxKey = "maxValue";
